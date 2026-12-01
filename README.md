@@ -2,6 +2,19 @@
 
 Share your solutions for [Advent of Code](https://adventofcode.com/)!
 
+# [2026](https://adventofcode.com/2026)
+
+| Project | Language |
+| ------- |--------- |
+| [dcoles/adventofcode](https://github.com/dcoles/adventofcode/tree/master/2026#readme) | Rust |
+
+# [2025](https://adventofcode.com/2025)
+
+| Project | Language |
+| ------- |--------- |
+| [dcoles/adventofcode](https://github.com/dcoles/adventofcode/tree/master/2025#readme) | Rust |
+| [drakonstein/advent](https://github.com/drakonstein/advent/tree/main/2025) | BASH |
+
 # [2024](https://adventofcode.com/2024)
 
 | Project | Language |
