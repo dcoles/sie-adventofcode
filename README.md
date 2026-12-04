@@ -7,6 +7,7 @@ Share your solutions for [Advent of Code](https://adventofcode.com/)!
 | Project | Language |
 | ------- |--------- |
 | [dcoles/adventofcode](https://github.com/dcoles/adventofcode/tree/master/2026#readme) | Rust |
+| [labcoder/adventofcode](https://github.com/labcoder/adventofcode/tree/main/2026) | Rust |
 
 # [2025](https://adventofcode.com/2025)
 
